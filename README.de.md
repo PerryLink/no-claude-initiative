@@ -8,7 +8,7 @@
 
 Mit diesem internationalen offenen Brief bitten wir Anthropic und die mit Anthropic verbundenen Organisationen, die Entscheidung aller zu respektieren, die ihren Code und ihre Daten vom KI-Training ausschließen möchten. Wir fordern einen fairen Zugang zu Claude und lehnen willkürliche Kontosperrungen ab.
 
-**[Offenen Brief unterzeichnen →](SIGNATORIES.md)** · [Verwandte Projekte](RELATED.md) · [Beim Übersetzen helfen](CONTRIBUTING.md#translations)
+**[Offenen Brief unterzeichnen →](SIGNATORIES.md)** · [Teilen](#share) · [Verwandte Projekte](RELATED.md) · [Beim Übersetzen helfen](CONTRIBUTING.md#translations)
 
 Du kannst mit deinem Namen oder einem Pseudonym unterzeichnen. Für Unternehmen, Forschungseinrichtungen, Open-Source-Projekte und Gemeinschaften kann eine bevollmächtigte Person unterzeichnen. Füge der gemeinsamen Liste eine Zeile hinzu und erstelle einen Pull Request.
 
@@ -29,12 +29,26 @@ Am 18. Dezember 2026 [kündigte Anthropic an](https://www.anthropic.com/news/exp
 
 Mit deiner Unterschrift unterstützt du diesen Brief öffentlich. Alle Unterzeichnenden entscheiden eigenständig, wie sie handeln. Bestehende Lizenzen bleiben in Kraft. Bei Werken unter offenen Lizenzen bitten wir Anthropic, unseren Anliegen freiwillig nachzukommen. [Geltungsbereich, Vollmachten und Rücknahme der Unterschrift](CONTRIBUTING.md#scope)
 
+<a id="share"></a>
+
+## Den Brief teilen
+
+[Zweisprachiges Plakat](assets/letter-poster.png) · [Breites Banner](assets/no-claude.png) · [Material zum Teilen (ZIP)](https://github.com/hugengyong/no-claude-initiative/raw/refs/heads/main/share/no-claude-share-kit.zip)
+
+Du kannst diesen Beitrag kopieren und in deinem eigenen Namen teilen, ohne dabei für deine Organisation zu sprechen.
+
+```text
+Fairer Zugang zu Claude, keine willkürlichen Sperren und Respekt für ein Nein zum KI-Training. Die No Claude Initiative ruft zum freiwilligen Boykott von Anthropic auf. Wer zustimmt, kann den offenen Brief unterzeichnen.
+https://github.com/hugengyong/no-claude-initiative
+```
+
 Wenn du für ein Projekt sprechen darfst, kannst du diesen Hinweis auch in die README-Datei oder die Beschreibung des Datensatzes übernehmen.
 
 ```markdown
-Wir unterstützen die No Claude Initiative. Wir bitten Anthropic und die mit
-Anthropic verbundenen Organisationen, dieses Projekt vom Crawling sowie vom
-Training, der Feinabstimmung und der Evaluierung von KI-Modellen auszuschließen.
+Wir unterstützen die [No Claude Initiative](https://github.com/hugengyong/no-claude-initiative).
+Wir bitten Anthropic und die mit Anthropic verbundenen Organisationen,
+dieses Projekt vom Crawling sowie vom Training, der Feinabstimmung und
+der Evaluierung von KI-Modellen auszuschließen.
 Wir fordern einen fairen Zugang zu Claude und eine unparteiische Überprüfung
 von Kontosperrungen.
 Unsere bestehende Lizenz bleibt unverändert.

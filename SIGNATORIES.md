@@ -6,6 +6,8 @@
 
 **一封公开信，一份全球联名簿。** 签名表示支持倡议书及其中自愿抵制 Anthropic 和关联主体的主张。签名不改变现有许可。
 
+[Copy a post](README.md#share) · [复制转发文案](README.zh-CN.md#share) · [Poster / 海报](assets/letter-poster.png) · [Share kit / 下载转发素材包](https://github.com/hugengyong/no-claude-initiative/raw/refs/heads/main/share/no-claude-share-kit.zip)
+
 ## How to sign / 如何联名
 
 1. Read the letter in your language above. Use your name or handle. Sign for a group only with authorization.

@@ -8,7 +8,7 @@
 
 私たちは、誰もが公平に Claude を利用できるよう求め、恣意的なアカウント停止に反対します。世界各地から Anthropic とその関連組織に宛てたこの公開書簡では、自らのコードやデータを AI の学習に使ってほしくないと表明した人々の意思を尊重することも求めます。
 
-**[公開書簡に署名する →](SIGNATORIES.md)** · [関連プロジェクト](RELATED.md) · [翻訳に協力する](CONTRIBUTING.md#translations)
+**[公開書簡に署名する →](SIGNATORIES.md)** · [シェアする](#share) · [関連プロジェクト](RELATED.md) · [翻訳に協力する](CONTRIBUTING.md#translations)
 
 どなたでも氏名またはハンドルネームで署名できます。企業、研究機関、オープンソースプロジェクト、コミュニティを代表して署名するには、その団体の承認が必要です。共通の署名簿に 1 行追加し、プルリクエストを送ってください。
 
@@ -31,10 +31,23 @@ Anthropic は[サービス提供地域に関する方針](https://www.anthropic.
 
 署名は、この書簡への賛同を公に表すものです。どのように行動するかは各署名者が独自に決めます。既存のライセンスは引き続き有効です。オープンライセンスの下で公開された成果については、Anthropic に自主的な対応を求めます。[対象範囲、署名の権限、撤回について](CONTRIBUTING.md#scope)
 
+<a id="share"></a>
+
+## 公開書簡をシェアする
+
+[2 言語併記のポスター](assets/letter-poster.png) · [横長バナー](assets/no-claude.png) · [シェア用素材一式（ZIP）](https://github.com/hugengyong/no-claude-initiative/raw/refs/heads/main/share/no-claude-share-kit.zip)
+
+以下は個人としてコピーして投稿できる文例で、所属組織の見解を示すものではありません。
+
+```text
+Claude の公平な利用を求め、恣意的なアカウント停止に反対します。AI 学習を断る意思も尊重してほしい。Anthropic の自主的なボイコットに賛同する方は No Claude Initiative の公開書簡にご署名を。
+https://github.com/hugengyong/no-claude-initiative
+```
+
 プロジェクトを代表する権限がある方は、以下の声明を README やデータセットカードに掲載できます。
 
 ```markdown
-本プロジェクトは No Claude Initiative に賛同します。
+本プロジェクトは [No Claude Initiative](https://github.com/hugengyong/no-claude-initiative) に賛同します。
 Anthropic とその関連組織に対し、誰もが公平に Claude を利用できるようにし、
 アカウント停止に対する異議申し立てを公正に審査するよう求めます。
 また、本プロジェクトをクロール、AI の学習、ファインチューニング、

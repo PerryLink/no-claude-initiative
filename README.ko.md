@@ -8,7 +8,7 @@
 
 우리는 누구나 Claude를 공평하게 이용할 수 있어야 한다고 믿으며, 자의적인 계정 정지에 반대합니다. 또한 자신의 코드와 데이터를 AI 학습에 사용하지 말아 달라는 기여자들의 뜻을 존중해 줄 것을 Anthropic과 그 관계사에 요청합니다. 전 세계 누구나 이 공개서한에 함께할 수 있습니다.
 
-**[공개서한에 서명하기 →](SIGNATORIES.md)** · [관련 프로젝트](RELATED.md) · [번역에 참여하기](CONTRIBUTING.md#translations)
+**[공개서한에 서명하기 →](SIGNATORIES.md)** · [공유하기](#share) · [관련 프로젝트](RELATED.md) · [번역에 참여하기](CONTRIBUTING.md#translations)
 
 누구나 이름이나 닉네임으로 서명할 수 있습니다. 기업, 연구 기관, 오픈 소스 프로젝트, 커뮤니티를 대표해 서명하려면 해당 단체의 위임을 받아야 합니다. 공용 서명 명단에 한 줄을 추가하고 풀 리퀘스트를 보내 주세요.
 
@@ -31,10 +31,23 @@ Anthropic은 [서비스 제공 지역 정책](https://www.anthropic.com/legal/su
 
 서명은 이 공개서한에 대한 지지를 공개적으로 표명하는 일입니다. 구체적인 행동은 각 서명자가 독립적으로 결정합니다. 기존 라이선스는 계속 유효합니다. 오픈 라이선스로 공개한 저작물에 대해서는 Anthropic이 자발적으로 요청을 존중해 주기를 바랍니다. [적용 범위, 서명 권한 및 철회](CONTRIBUTING.md#scope)
 
+<a id="share"></a>
+
+## 공개서한 공유하기
+
+[두 언어로 된 포스터](assets/letter-poster.png) · [가로형 배너](assets/no-claude.png) · [공유용 자료 모음(ZIP)](https://github.com/hugengyong/no-claude-initiative/raw/refs/heads/main/share/no-claude-share-kit.zip)
+
+아래 문구는 개인 자격으로 복사해 공유할 수 있으며 소속 단체의 입장을 대변하지 않습니다.
+
+```text
+Claude의 공정한 이용을 요구하며 자의적인 계정 정지에 반대합니다. AI 학습을 거부하는 뜻도 존중해 주세요. Anthropic 자발적 보이콧에 동의하시면 No Claude Initiative 공개서한에 서명해 주세요.
+https://github.com/hugengyong/no-claude-initiative
+```
+
 프로젝트를 대표할 권한이 있다면 아래 문구를 README나 데이터셋 카드에 넣어도 됩니다.
 
 ```markdown
-이 프로젝트는 No Claude Initiative를 지지합니다.
+이 프로젝트는 [No Claude Initiative](https://github.com/hugengyong/no-claude-initiative)를 지지합니다.
 Anthropic과 그 관계사에 누구나 Claude를 공평하게 이용할 수 있도록 하고
 계정 정지에 대한 이의 신청을 공정하게 심사해 줄 것을 요청합니다.
 또한 이 프로젝트를 크롤링, AI 학습, 미세 조정 및 평가 대상에서

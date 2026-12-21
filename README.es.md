@@ -8,7 +8,7 @@
 
 En esta carta abierta internacional pedimos a Anthropic y a sus entidades afiliadas que respeten la decisión de quienes se oponen a que su código y sus datos se utilicen para entrenar modelos de IA. Pedimos un acceso equitativo a Claude y nos oponemos a la suspensión arbitraria de cuentas.
 
-**[Firma la carta →](SIGNATORIES.md)** · [Proyectos relacionados](RELATED.md) · [Ayuda a traducir](CONTRIBUTING.md#translations)
+**[Firma la carta →](SIGNATORIES.md)** · [Comparte la carta](#share) · [Proyectos relacionados](RELATED.md) · [Ayuda a traducir](CONTRIBUTING.md#translations)
 
 Cualquier persona puede firmar con su nombre o seudónimo. Las empresas, las instituciones de investigación, los proyectos de código abierto y las comunidades pueden firmar a través de un representante autorizado. Añade una fila a la lista común y envía un pull request.
 
@@ -29,12 +29,26 @@ El 18 de diciembre de 2026, [Anthropic anunció](https://www.anthropic.com/news/
 
 Al firmar, expresas públicamente tu apoyo a esta carta. Cada firmante decide por su cuenta cómo actuar. Las licencias vigentes se mantienen. En el caso de obras con licencias abiertas, pedimos a Anthropic que atienda estas solicitudes de forma voluntaria. [Alcance, autorizaciones y retirada de la firma](CONTRIBUTING.md#scope)
 
+<a id="share"></a>
+
+## Comparte la carta
+
+[Cartel bilingüe](assets/letter-poster.png) · [Banner horizontal](assets/no-claude.png) · [Material para compartir (ZIP)](https://github.com/hugengyong/no-claude-initiative/raw/refs/heads/main/share/no-claude-share-kit.zip)
+
+Puedes copiar y compartir este mensaje a título personal, sin hablar en nombre de tu organización.
+
+```text
+Pido acceso justo a Claude, sin bloqueos arbitrarios, y respeto a quien rechace el uso de sus datos para entrenar IA. Si apoyas el boicot voluntario a Anthropic, firma la carta de No Claude Initiative.
+https://github.com/hugengyong/no-claude-initiative
+```
+
 Si tienes autorización para hablar en nombre de un proyecto, también puedes copiar este aviso en su README o en la ficha del conjunto de datos.
 
 ```markdown
-Apoyamos No Claude Initiative. Pedimos a Anthropic y a sus
-entidades afiliadas que no rastreen este proyecto y que lo excluyan del
-entrenamiento, el ajuste fino y la evaluación de modelos de IA.
+Apoyamos [No Claude Initiative](https://github.com/hugengyong/no-claude-initiative).
+Pedimos a Anthropic y a sus entidades afiliadas que no rastreen este proyecto
+y que lo excluyan del entrenamiento, el ajuste fino y la evaluación de
+modelos de IA.
 Pedimos un acceso equitativo a Claude y una revisión imparcial de las
 suspensiones de cuentas.
 Estas solicitudes no modifican la licencia vigente.

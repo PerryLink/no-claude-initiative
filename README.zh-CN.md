@@ -8,7 +8,7 @@
 
 我们邀请全球个人和组织共同签署这封公开信，呼吁 Anthropic 及其关联主体保障用户公平使用 Claude 的权利，停止任意封禁账号，尊重贡献者拒绝将代码和数据用于 AI 训练的选择。
 
-**[参与联名 →](SIGNATORIES.md)** · [相关项目](RELATED.md) · [贡献翻译](CONTRIBUTING.md#translations)
+**[参与联名 →](SIGNATORIES.md)** · [分享联名倡议](#share) · [相关项目](RELATED.md) · [贡献翻译](CONTRIBUTING.md#translations)
 
 个人可以用姓名或网名签署。企业、研究机构、开源项目和社区可由授权代表签署。所有语言共用一份联名簿，提交一个 Pull Request（PR），添加一行即可。
 
@@ -31,10 +31,26 @@
 
 签名表示公开支持这封信。每位联名者独立决定如何行动。现有许可继续有效。对于已按开放许可发布的作品，我们请求 Anthropic 自愿尊重上述意愿。[查看适用范围、授权与撤回说明](CONTRIBUTING.md#scope)
 
+<a id="share"></a>
+
+## 分享联名倡议
+
+[中英对照海报](assets/letter-poster.png) · [横版配图](assets/no-claude.png) · **[下载完整转发素材包（ZIP）](https://github.com/hugengyong/no-claude-initiative/raw/refs/heads/main/share/no-claude-share-kit.zip)**
+
+复制下面的短帖，配上任意一张图就能转发。素材包内含两张配图和七种语言的文案。个人转发只代表本人，不代表所在组织联名。
+
+```text
+谁能使用 Claude？谁能决定我们的代码是否用于训练 Claude？
+
+我希望用户能公平使用 Claude，免受任意封禁，也希望贡献者说「请别用我的代码训练 AI」时能得到尊重。如果你认同 No Claude Initiative 自愿抵制 Anthropic 的主张，欢迎一起联名。
+https://github.com/hugengyong/no-claude-initiative
+```
+
 如果你有权代表项目，也可以把下面的声明放进项目 README 或数据集说明。
 
 ```markdown
-本项目支持 No Claude Initiative。我们主张公平使用 Claude，要求公正复核账号封禁决定。
+本项目支持 [No Claude Initiative](https://github.com/hugengyong/no-claude-initiative)。
+我们主张公平使用 Claude，要求公正复核账号封禁决定。
 我们请求 Anthropic 及其关联主体停止抓取本项目内容，
 并将其排除在 AI 训练、微调和评测之外。本声明不改变现有许可。
 ```

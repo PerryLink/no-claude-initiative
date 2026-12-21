@@ -8,7 +8,7 @@
 
 A global open letter calling on Anthropic and its affiliates to ensure fair access to Claude, end arbitrary account suspensions and respect contributors who decline to have their code and data used for AI training.
 
-**[Sign the letter →](SIGNATORIES.md)** · [Related projects](RELATED.md) · [Help translate](CONTRIBUTING.md#translations)
+**[Sign the letter →](SIGNATORIES.md)** · [Share the letter](#share) · [Related projects](RELATED.md) · [Help translate](CONTRIBUTING.md#translations)
 
 Anyone can sign with a name or handle. Companies, research institutions, open source projects and communities can sign through an authorized representative. Add one row to the shared list in a pull request.
 
@@ -31,10 +31,26 @@ People should be able to challenge a decision that cuts off their access to AI t
 
 Signing publicly endorses this letter. Each signatory decides independently how to act. Existing licenses stay in force. For openly licensed work, we ask Anthropic to honor these requests voluntarily. [Scope, permissions and withdrawal](CONTRIBUTING.md#scope)
 
+<a id="share"></a>
+
+## Share the letter
+
+[Bilingual poster](assets/letter-poster.png) · [Wide banner](assets/no-claude.png) · **[Download the share kit (ZIP)](https://github.com/hugengyong/no-claude-initiative/raw/refs/heads/main/share/no-claude-share-kit.zip)**
+
+Copy the post below and attach either image. The ZIP includes both images and ready-to-share posts in seven languages. Sharing in a personal capacity does not sign up your organization.
+
+```text
+Who gets to use Claude? Who decides what trains it?
+
+I support fair access, oppose arbitrary bans and want AI labs to honor training opt-outs. Read and sign the No Claude Initiative’s call for a voluntary boycott of Anthropic.
+https://github.com/hugengyong/no-claude-initiative
+```
+
 If you can speak for a project, you can also copy this notice into its README or dataset card.
 
 ```markdown
-We support the No Claude Initiative. We call for fair access to Claude
+We support the [No Claude Initiative](https://github.com/hugengyong/no-claude-initiative).
+We call for fair access to Claude
 and a fair review of account suspensions. We ask Anthropic and its affiliates
 to exclude this project from crawling, AI training, fine-tuning and evaluation.
 This request leaves our existing license unchanged.
