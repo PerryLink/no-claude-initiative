@@ -2,15 +2,19 @@
 
 **English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![No Claude Initiative — a red prohibition sign crosses out Claude above an open book. Sign the letter.](assets/no-claude.png)](SIGNATORIES.md)
+[![No Claude Initiative — a red slash crosses out Claude above an open book. Star the project, sign via Issue or PR, or share the letter.](assets/no-claude.png)](SIGNATORIES.md)
+
+**[⭐ Star on GitHub](https://github.com/hugengyong/no-claude-initiative)** · **[✍️ Sign as an individual](https://github.com/hugengyong/no-claude-initiative/issues/new?template=individual.yml)** · **[🏢 Sign for an organization](https://github.com/hugengyong/no-claude-initiative/issues/new?template=organization.yml)** · **[📢 Share the letter](#share)**
 
 > **Collective Intelligence. Shared Prosperity.**
 
 A global open letter calling on Anthropic and its affiliates to ensure fair access to Claude, end arbitrary account suspensions and respect contributors who decline to have their code and data used for AI training.
 
-**[Sign the letter →](SIGNATORIES.md)** · [Share the letter](#share) · [Related projects](RELATED.md) · [Help translate](CONTRIBUTING.md#translations)
+**Signing for yourself?** Enter your name or handle and confirm. **Signing for a company, project, community or institution?** An authorized representative can enter the organization’s name and type and confirm their authority.
 
-Anyone can sign with a name or handle. Companies, research institutions, open source projects and communities can sign through an authorized representative. Add one row to the shared list in a pull request.
+The links above open public GitHub Issue forms. No file edits needed. You can also [sign by pull request (PR)](SIGNATORIES.md#pr). Choose just one method. Approved signatures appear on the same public list. Starring and sharing are optional.
+
+[Related projects](RELATED.md) · [Help translate](CONTRIBUTING.md#translations)
 
 ## An open letter to Anthropic
 
@@ -42,7 +46,7 @@ Copy the post below and attach either image. The ZIP includes both images and re
 ```text
 Who gets to use Claude? Who decides what trains it?
 
-I support fair access, oppose arbitrary bans and want AI labs to honor training opt-outs. Read and sign the No Claude Initiative’s call for a voluntary boycott of Anthropic.
+I want fair access, an end to arbitrary bans and a say in how my work trains AI. Support No Claude Initiative’s voluntary boycott of Anthropic. Sign via Issue or PR.
 https://github.com/hugengyong/no-claude-initiative
 ```
 

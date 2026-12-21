@@ -1,0 +1,48 @@
+name: Sign for an organization / 企业或组织联名
+description: For authorized representatives of companies, projects, communities and institutions. 由授权代表填写。
+title: "[Organization] Sign the letter / 企业或组织联名"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read the [letter](https://github.com/hugengyong/no-claude-initiative) first. **This Issue and your GitHub username will be public.** A maintainer will check your authorization and add the approved entry to the [list](https://github.com/hugengyong/no-claude-initiative/blob/main/SIGNATORIES.md). Do not upload private documents or contact details.
+
+        请先阅读[倡议书](https://github.com/hugengyong/no-claude-initiative/blob/main/README.zh-CN.md)。**本 Issue 和你的 GitHub 用户名将公开显示。** 维护者核实授权、审核通过后会将组织录入[联名簿](https://github.com/hugengyong/no-claude-initiative/blob/main/SIGNATORIES.md)。请勿上传内部文件、证件或私人联系方式。
+  - type: input
+    id: organization-name
+    attributes:
+      label: Organization or project name / 企业、组织或项目名称
+      description: Use the public name you want on the list. 填写希望在联名簿上显示的名称。
+    validations:
+      required: true
+  - type: dropdown
+    id: organization-type
+    attributes:
+      label: Type / 类型
+      options:
+        - Company / 企业
+        - Open source project / 开源项目
+        - Community / 社区
+        - Research institution / 研究机构
+        - Other organization / 其他组织
+    validations:
+      required: true
+  - type: input
+    id: public-url
+    attributes:
+      label: Public confirmation link / 公开授权说明链接
+      description: |
+        Skip this if your account shows your authority to sign. Otherwise, link to confirmation on your official site or repository.
+        账号可核实授权时可留空。否则，请提供官网或官方仓库中确认授权的公开链接。
+      placeholder: https://
+    validations:
+      required: false
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Confirmation / 联名确认
+      options:
+        - label: I am authorized to sign for this organization. 我已获授权代表该组织签署。
+          required: true
+        - label: The organization has read and supports the letter and agrees to publish this entry. 该组织已阅读并支持倡议，同意公开本条联名信息。
+          required: true

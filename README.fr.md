@@ -2,15 +2,17 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![No Claude Initiative avec le mot « Claude » barré](assets/no-claude.png)](SIGNATORIES.md)
+[![Bannière de No Claude Initiative avec le mot « Claude » barré. Vous pouvez donner une étoile sur GitHub, signer la lettre (via une Issue ou une PR) ou relayer l’appel.](assets/no-claude.png)](SIGNATORIES.md)
+
+**[⭐ Donner une étoile sur GitHub](https://github.com/hugengyong/no-claude-initiative)** · **[✍️ Signer à titre personnel](https://github.com/hugengyong/no-claude-initiative/issues/new?template=individual.yml)** · **[🏢 Signer pour une organisation](https://github.com/hugengyong/no-claude-initiative/issues/new?template=organization.yml)** · **[📢 Relayer l’appel](#share)**
 
 > **Intelligence collective. Prospérité partagée.**
 
 Par cette lettre ouverte internationale, nous demandons à Anthropic et à ses entités affiliées de respecter le choix des personnes qui refusent que leur code et leurs données servent à entraîner des modèles d’IA. Nous demandons un accès équitable à Claude et nous opposons aux suspensions arbitraires de comptes.
 
-**[Signer la lettre →](SIGNATORIES.md)** · [Partager](#share) · [Projets connexes](RELATED.md) · [Contribuer à la traduction](CONTRIBUTING.md#translations)
+[Projets connexes](RELATED.md) · [Contribuer à la traduction](CONTRIBUTING.md#translations)
 
-Vous pouvez signer de votre nom ou sous pseudonyme. Les entreprises, les établissements de recherche, les projets open source et les communautés peuvent signer par l’intermédiaire d’une personne habilitée à les représenter. Ajoutez une ligne à la liste commune et soumettez une pull request.
+À titre personnel, indiquez votre nom ou un pseudonyme. Pour signer au nom d’une entreprise, d’une institution, d’un projet open source ou d’une communauté, il faut son autorisation. Les formulaires permettent de créer une Issue publique sans modifier de fichier. Vous pouvez aussi [signer via une PR](SIGNATORIES.md#pr). Une seule démarche suffit. Après validation, toutes les signatures sont publiées dans la même liste. Libre à vous de donner une étoile ou de relayer l’appel.
 
 ## Lettre ouverte à Anthropic
 
@@ -38,7 +40,7 @@ En signant, vous soutenez publiquement cette lettre. Chaque signataire décide l
 Vous pouvez copier et partager ce message à titre personnel, sans engager votre organisation.
 
 ```text
-Je défends un accès équitable à Claude, sans blocage arbitraire, et le droit de refuser que mes données servent à entraîner une IA. Lisez et signez l’appel de No Claude Initiative au boycott volontaire d’Anthropic.
+Pour un accès équitable à Claude, sans blocage arbitraire, et le droit de refuser que mes données servent à entraîner une IA. Signez l’appel de No Claude Initiative au boycott volontaire d’Anthropic via une Issue ou une PR.
 https://github.com/hugengyong/no-claude-initiative
 ```
 

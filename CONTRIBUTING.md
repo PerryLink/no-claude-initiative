@@ -6,17 +6,29 @@
 
 ## Signing and withdrawal / 联名和撤回
 
-**Sign.** Read the letter and search the [shared list](SIGNATORIES.md) for your name. Edit the file on GitHub, fork if prompted and add one row without a blank line. Preview the table and open a pull request against `main`. Pick one action in the [PR template](.github/PULL_REQUEST_TEMPLATE.md). Your entry appears after review and merge.
+**Sign.** Read the letter and check the [shared list](SIGNATORIES.md) for duplicates. Choose one method and include one signatory per request. Both public GitHub Issue forms are for new signatures only and require no file edits.
 
-**联名。** 阅读倡议后，先在[联名簿](SIGNATORIES.md)确认没有重复条目。在 GitHub 编辑文件，按提示创建副本（Fork），紧接表格最后一行添加一行。预览后向 `main` 提交 PR，在 [PR 模板](.github/PULL_REQUEST_TEMPLATE.md)中选择一项操作。审核合并后即列入名单。
+- **[Sign as an individual](https://github.com/hugengyong/no-claude-initiative/issues/new?template=individual.yml)**. Enter your name or handle and tick one box to confirm your support and consent to be listed as an individual.
+- **[Sign for an organization](https://github.com/hugengyong/no-claude-initiative/issues/new?template=organization.yml)**. Enter the name and select a type (company, open source project, community, research institution or other organization). Confirm your authority and the organization's support and consent to be listed.
+- **[Pull request (PR)](SIGNATORIES.md#pr)**. Edit the file on GitHub, fork if prompted and add one row without a blank line. Preview the table, open a PR against `main` and complete the [checklist](.github/PULL_REQUEST_TEMPLATE.md). Your entry appears after review and merge.
 
-**Groups.** Use an authorized, verifiable account or link to public confirmation on the group's official site or repository. Never post private documents or contact details. Maintainers check authorization, duplicates and formatting. A personal signature represents only the individual.
+**联名。** 阅读倡议后，先在[联名簿](SIGNATORIES.md)查重。以下方式任选其一，每份申请只填一位联名者。两个公开的 GitHub Issue 表单仅用于新增联名，无需编辑文件。
 
-**团体。** 请用可核实的授权账号提交，或在 PR 中附上官网或官方仓库的公开授权说明。请勿上传私人文件和联系方式。维护者会核对授权、重复项和格式。个人签名仅代表本人。
+- **[个人联名](https://github.com/hugengyong/no-claude-initiative/issues/new?template=individual.yml)**。只需填写姓名或网名，勾选一项，确认支持倡议并同意以个人身份公开联名。
+- **[企业 / 组织联名](https://github.com/hugengyong/no-claude-initiative/issues/new?template=organization.yml)**。填写组织名称，选择类型（企业、开源项目、社区、研究机构或其他组织）。勾选确认已获授权，且组织支持倡议并同意公开联名。
+- **[提交 PR](SIGNATORIES.md#pr)**。在 GitHub 编辑文件，按提示创建副本（Fork），紧接表格末尾添加一行。预览后向 `main` 提交 PR，勾选 [PR 模板](.github/PULL_REQUEST_TEMPLATE.md)中的相应确认项。审核合并后即列入名单。
 
-**Update or withdraw.** Use the original account or another verifiably authorized account to edit or delete your row in a PR. No reason is needed. Past commits, PRs and copies may retain earlier entries. Report impersonation on the original PR.
+**Authorization and privacy.** If your organization's official account shows your authority to sign, you can skip the link. Otherwise, link to public confirmation on its official site or repository. The Issue and your GitHub username are public. Never post private documents or contact details.
 
-**更新或撤回。** 使用原账号或其他可核实授权的账号，通过 PR 修改或删除原行，无需说明理由。历史提交、PR 和其他副本仍可能保留旧记录。如遇冒名，请在原 PR 中提出核查请求。
+**授权与隐私。** 代表企业或组织时，若官方账号可核实授权，链接可留空。否则，请附上官网或官方仓库的公开授权说明链接。Issue 和 GitHub 用户名会公开显示，请勿上传私人文件或公开私人联系方式。
+
+**Review.** Maintainers confirm consent, check for duplicates and verify authorization and formatting. They manually add approved signatures from Issues. For individuals, they record the chosen name and “Individual”, leaving the URL as `—` without a GitHub profile link.
+
+**审核。** 维护者会确认联名意愿、查重并核对授权和格式。Issue 审核通过后，维护者会手动录入联名簿。个人表单只登记所填名称和“个人”类型，链接栏保留 `—`，不添加 GitHub 账号链接。
+
+**Update or withdraw.** Use the original account or another verifiably authorized account. Comment on the original Issue or submit a PR to edit or delete your row. No reason is needed. Past Issues, commits, PRs and copies may retain earlier entries. Report impersonation on the original Issue or PR.
+
+**更新或撤回。** 请用原账号或其他可核实授权的账号，在原 Issue 下留言，或提交 PR 修改或删除原行，无需说明理由。历史 Issue、提交、PR 和其他副本仍可能保留旧记录。如遇冒名，请在原 Issue 或 PR 中提出核查请求。
 
 ## Scope of the letter / 倡议范围
 

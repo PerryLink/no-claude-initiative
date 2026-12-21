@@ -1,0 +1,25 @@
+name: Sign as an individual / 个人联名
+description: Sign with a name or handle. 用姓名或网名签署，仅代表本人。
+title: "[Individual] Sign the letter / 个人联名"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read the [letter](https://github.com/hugengyong/no-claude-initiative) first. **This Issue and your GitHub username will be public.** A maintainer will add only your chosen name and “Individual” to the [list](https://github.com/hugengyong/no-claude-initiative/blob/main/SIGNATORIES.md) after review.
+
+        请先阅读[倡议书](https://github.com/hugengyong/no-claude-initiative/blob/main/README.zh-CN.md)。**本 Issue 和你的 GitHub 用户名将公开显示。** 审核通过后，维护者只会在[联名簿](https://github.com/hugengyong/no-claude-initiative/blob/main/SIGNATORIES.md)登记你填写的名称和“个人”类型。
+  - type: input
+    id: public-name
+    attributes:
+      label: Name or handle / 姓名或网名
+      placeholder: Alex / 小林
+      description: Leave out private contact details. 请勿填写私人联系方式。
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Confirmation / 联名确认
+      options:
+        - label: I have read and support the letter and agree to be listed in a personal capacity. 我已阅读并支持倡议，同意以个人身份公开联名。
+          required: true

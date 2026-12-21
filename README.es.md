@@ -2,15 +2,17 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![No Claude Initiative con la palabra «Claude» tachada](assets/no-claude.png)](SIGNATORIES.md)
+[![Banner de No Claude Initiative con la palabra «Claude» tachada. Puedes dar una estrella en GitHub, firmar la carta (por Issue o PR) o compartir la iniciativa.](assets/no-claude.png)](SIGNATORIES.md)
+
+**[⭐ Dale una estrella en GitHub](https://github.com/hugengyong/no-claude-initiative)** · **[✍️ Firma a título personal](https://github.com/hugengyong/no-claude-initiative/issues/new?template=individual.yml)** · **[🏢 Firma en nombre de una organización](https://github.com/hugengyong/no-claude-initiative/issues/new?template=organization.yml)** · **[📢 Comparte la iniciativa](#share)**
 
 > **Inteligencia colectiva. Prosperidad compartida.**
 
 En esta carta abierta internacional pedimos a Anthropic y a sus entidades afiliadas que respeten la decisión de quienes se oponen a que su código y sus datos se utilicen para entrenar modelos de IA. Pedimos un acceso equitativo a Claude y nos oponemos a la suspensión arbitraria de cuentas.
 
-**[Firma la carta →](SIGNATORIES.md)** · [Comparte la carta](#share) · [Proyectos relacionados](RELATED.md) · [Ayuda a traducir](CONTRIBUTING.md#translations)
+[Proyectos relacionados](RELATED.md) · [Ayuda a traducir](CONTRIBUTING.md#translations)
 
-Cualquier persona puede firmar con su nombre o seudónimo. Las empresas, las instituciones de investigación, los proyectos de código abierto y las comunidades pueden firmar a través de un representante autorizado. Añade una fila a la lista común y envía un pull request.
+Si firmas a título personal, indica tu nombre o seudónimo. Para representar a una empresa, institución, proyecto de código abierto o comunidad, necesitas autorización. Los formularios abren un Issue público sin que tengas que editar archivos. También puedes [firmar con un PR](SIGNATORIES.md#pr). Elige solo una vía. Una vez aprobadas, todas las firmas se publican en la misma lista. Tú decides si quieres dar una estrella o compartir la iniciativa.
 
 ## Carta abierta a Anthropic
 
@@ -38,7 +40,7 @@ Al firmar, expresas públicamente tu apoyo a esta carta. Cada firmante decide po
 Puedes copiar y compartir este mensaje a título personal, sin hablar en nombre de tu organización.
 
 ```text
-Pido acceso justo a Claude, sin bloqueos arbitrarios, y respeto a quien rechace el uso de sus datos para entrenar IA. Si apoyas el boicot voluntario a Anthropic, firma la carta de No Claude Initiative.
+Pido acceso justo a Claude, sin bloqueos arbitrarios, y respeto a quien rechace el uso de sus datos para entrenar IA. Si apoyas el boicot voluntario a Anthropic, firma la carta de No Claude Initiative con un Issue o un PR.
 https://github.com/hugengyong/no-claude-initiative
 ```
 

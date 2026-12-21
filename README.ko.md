@@ -2,15 +2,17 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **한국어** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![No Claude Initiative 배너. ‘Claude’라는 글자에 취소선이 그어져 있습니다.](assets/no-claude.png)](SIGNATORIES.md)
+[![No Claude Initiative 배너. ‘Claude’에 취소선이 그어져 있습니다. GitHub에서 Star를 누르거나 Issue 또는 PR로 서명하거나 공개서한을 공유해 참여할 수 있습니다.](assets/no-claude.png)](SIGNATORIES.md)
+
+**[⭐ GitHub에서 Star로 응원하기](https://github.com/hugengyong/no-claude-initiative)** · **[✍️ 개인으로 서명하기](https://github.com/hugengyong/no-claude-initiative/issues/new?template=individual.yml)** · **[🏢 기업·단체 명의로 서명하기](https://github.com/hugengyong/no-claude-initiative/issues/new?template=organization.yml)** · **[📢 공개서한 공유하기](#share)**
 
 > **모두의 지혜로, 모두의 번영을.**
 
 우리는 누구나 Claude를 공평하게 이용할 수 있어야 한다고 믿으며, 자의적인 계정 정지에 반대합니다. 또한 자신의 코드와 데이터를 AI 학습에 사용하지 말아 달라는 기여자들의 뜻을 존중해 줄 것을 Anthropic과 그 관계사에 요청합니다. 전 세계 누구나 이 공개서한에 함께할 수 있습니다.
 
-**[공개서한에 서명하기 →](SIGNATORIES.md)** · [공유하기](#share) · [관련 프로젝트](RELATED.md) · [번역에 참여하기](CONTRIBUTING.md#translations)
+[관련 프로젝트](RELATED.md) · [번역에 참여하기](CONTRIBUTING.md#translations)
 
-누구나 이름이나 닉네임으로 서명할 수 있습니다. 기업, 연구 기관, 오픈 소스 프로젝트, 커뮤니티를 대표해 서명하려면 해당 단체의 위임을 받아야 합니다. 공용 서명 명단에 한 줄을 추가하고 풀 리퀘스트를 보내 주세요.
+개인은 이름이나 닉네임을 입력해 주세요. 기업, 기관, 오픈 소스 프로젝트, 커뮤니티를 대표해 서명하려면 해당 단체의 위임을 받아야 합니다. 위 양식을 이용하면 파일을 편집하지 않고 공개 Issue를 만들 수 있습니다. 대신 [PR로 서명](SIGNATORIES.md#pr)하셔도 됩니다. 두 방법 중 하나만 선택해 주세요. 검토를 거쳐 승인되면 같은 명단에 이름이 올라갑니다. Star를 누르거나 공개서한을 공유하는 것은 자유입니다.
 
 ## Anthropic에 보내는 공개서한
 
@@ -40,7 +42,7 @@ Anthropic은 [서비스 제공 지역 정책](https://www.anthropic.com/legal/su
 아래 문구는 개인 자격으로 복사해 공유할 수 있으며 소속 단체의 입장을 대변하지 않습니다.
 
 ```text
-Claude의 공정한 이용을 요구하며 자의적인 계정 정지에 반대합니다. AI 학습을 거부하는 뜻도 존중해 주세요. Anthropic 자발적 보이콧에 동의하시면 No Claude Initiative 공개서한에 서명해 주세요.
+Claude의 공정한 이용을 요구하며 자의적인 계정 정지에 반대합니다. AI 학습을 거부하는 뜻도 존중해 주세요. Anthropic 자발적 보이콧에 동의하시면 Issue나 PR로 No Claude Initiative 공개서한에 서명해 주세요.
 https://github.com/hugengyong/no-claude-initiative
 ```
 

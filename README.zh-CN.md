@@ -2,15 +2,19 @@
 
 [English](README.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![No Claude Initiative · 书页上方的红色禁用符号划过 Claude 字样，点击参与联名](assets/no-claude.png)](SIGNATORIES.md)
+[![No Claude Initiative · 书页上方的红色禁用符号划过 Claude 字样。你可以点星支持、通过 Issue 或 PR 联名，也可以转发倡议。](assets/no-claude.png)](SIGNATORIES.md)
+
+**[⭐ 点星支持](https://github.com/hugengyong/no-claude-initiative)** · **[✍️ 个人联名](https://github.com/hugengyong/no-claude-initiative/issues/new?template=individual.yml)** · **[🏢 企业 / 组织联名](https://github.com/hugengyong/no-claude-initiative/issues/new?template=organization.yml)** · **[📢 转发倡议](#share)**
 
 > **集众人之智，谋众人之福。**
 
 我们邀请全球个人和组织共同签署这封公开信，呼吁 Anthropic 及其关联主体保障用户公平使用 Claude 的权利，停止任意封禁账号，尊重贡献者拒绝将代码和数据用于 AI 训练的选择。
 
-**[参与联名 →](SIGNATORIES.md)** · [分享联名倡议](#share) · [相关项目](RELATED.md) · [贡献翻译](CONTRIBUTING.md#translations)
+**个人联名**只需填写姓名或网名，勾选确认。**企业、开源项目、社区和研究机构**由授权代表填写组织名称和类型，并确认授权。
 
-个人可以用姓名或网名签署。企业、研究机构、开源项目和社区可由授权代表签署。所有语言共用一份联名簿，提交一个 Pull Request（PR），添加一行即可。
+上方两个联名入口会打开公开的 GitHub Issue 表单，无需编辑文件。也可以[通过 PR 联名](SIGNATORIES.md#pr)。任选一种方式，审核通过后都将列入同一份全球联名簿。点星和转发均为自愿。
+
+[相关项目](RELATED.md) · [贡献翻译](CONTRIBUTING.md#translations)
 
 ## 致 Anthropic 的公开信
 
@@ -42,7 +46,7 @@
 ```text
 谁能使用 Claude？谁能决定我们的代码是否用于训练 Claude？
 
-我希望用户能公平使用 Claude，免受任意封禁，也希望贡献者说「请别用我的代码训练 AI」时能得到尊重。如果你认同 No Claude Initiative 自愿抵制 Anthropic 的主张，欢迎一起联名。
+我希望用户能公平使用 Claude，免受任意封禁，也希望贡献者说「请别用我的代码训练 AI」时能得到尊重。如果你认同 No Claude Initiative 自愿抵制 Anthropic 的主张，欢迎填写 Issue 表单或提交 PR 联名。
 https://github.com/hugengyong/no-claude-initiative
 ```
 

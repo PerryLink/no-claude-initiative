@@ -2,15 +2,17 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · **日本語** · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![No Claude Initiative のバナー。「Claude」の文字に取り消し線が引かれています。](assets/no-claude.png)](SIGNATORIES.md)
+[![No Claude Initiative のバナー。「Claude」に取り消し線が引かれています。GitHub でスターを付ける、Issue または PR で署名する、公開書簡をシェアするという 3 つの参加方法を紹介しています。](assets/no-claude.png)](SIGNATORIES.md)
+
+**[⭐ GitHub でスターを付けて応援する](https://github.com/hugengyong/no-claude-initiative)** · **[✍️ 個人で署名する](https://github.com/hugengyong/no-claude-initiative/issues/new?template=individual.yml)** · **[🏢 企業・団体として署名する](https://github.com/hugengyong/no-claude-initiative/issues/new?template=organization.yml)** · **[📢 公開書簡をシェアする](#share)**
 
 > **みんなの知恵を、みんなの豊かさに。**
 
 私たちは、誰もが公平に Claude を利用できるよう求め、恣意的なアカウント停止に反対します。世界各地から Anthropic とその関連組織に宛てたこの公開書簡では、自らのコードやデータを AI の学習に使ってほしくないと表明した人々の意思を尊重することも求めます。
 
-**[公開書簡に署名する →](SIGNATORIES.md)** · [シェアする](#share) · [関連プロジェクト](RELATED.md) · [翻訳に協力する](CONTRIBUTING.md#translations)
+[関連プロジェクト](RELATED.md) · [翻訳に協力する](CONTRIBUTING.md#translations)
 
-どなたでも氏名またはハンドルネームで署名できます。企業、研究機関、オープンソースプロジェクト、コミュニティを代表して署名するには、その団体の承認が必要です。共通の署名簿に 1 行追加し、プルリクエストを送ってください。
+個人の方は氏名またはハンドルネームをご記入ください。企業、研究機関、オープンソースプロジェクト、コミュニティを代表して署名するには、その団体の承認が必要です。上のフォームから公開 Issue を作成できます。ファイルの編集は不要です。代わりに [PR で署名する](SIGNATORIES.md#pr)こともできます。申請はどちらか一方で十分です。承認後は同じ署名簿に名前が掲載されます。スターの追加や公開書簡のシェアは任意です。
 
 ## Anthropic への公開書簡
 
@@ -40,7 +42,7 @@ Anthropic は[サービス提供地域に関する方針](https://www.anthropic.
 以下は個人としてコピーして投稿できる文例で、所属組織の見解を示すものではありません。
 
 ```text
-Claude の公平な利用を求め、恣意的なアカウント停止に反対します。AI 学習を断る意思も尊重してほしい。Anthropic の自主的なボイコットに賛同する方は No Claude Initiative の公開書簡にご署名を。
+Claude の公平な利用を求め、恣意的なアカウント停止に反対します。AI 学習を断る意思も尊重してほしい。Anthropic の自主的なボイコットに賛同する方は、Issue または PR で No Claude Initiative の公開書簡にご署名を。
 https://github.com/hugengyong/no-claude-initiative
 ```
 

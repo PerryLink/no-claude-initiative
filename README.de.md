@@ -2,15 +2,17 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![No Claude Initiative mit dem durchgestrichenen Schriftzug „Claude“](assets/no-claude.png)](SIGNATORIES.md)
+[![Banner der No Claude Initiative mit durchgestrichenem „Claude“. Du kannst auf GitHub einen Stern vergeben, per Issue oder PR unterzeichnen oder den Brief teilen.](assets/no-claude.png)](SIGNATORIES.md)
+
+**[⭐ Auf GitHub einen Stern vergeben](https://github.com/hugengyong/no-claude-initiative)** · **[✍️ Als Privatperson unterzeichnen](https://github.com/hugengyong/no-claude-initiative/issues/new?template=individual.yml)** · **[🏢 Für eine Organisation unterzeichnen](https://github.com/hugengyong/no-claude-initiative/issues/new?template=organization.yml)** · **[📢 Den Brief teilen](#share)**
 
 > **Kollektive Intelligenz. Gemeinsamer Wohlstand.**
 
 Mit diesem internationalen offenen Brief bitten wir Anthropic und die mit Anthropic verbundenen Organisationen, die Entscheidung aller zu respektieren, die ihren Code und ihre Daten vom KI-Training ausschließen möchten. Wir fordern einen fairen Zugang zu Claude und lehnen willkürliche Kontosperrungen ab.
 
-**[Offenen Brief unterzeichnen →](SIGNATORIES.md)** · [Teilen](#share) · [Verwandte Projekte](RELATED.md) · [Beim Übersetzen helfen](CONTRIBUTING.md#translations)
+[Verwandte Projekte](RELATED.md) · [Beim Übersetzen helfen](CONTRIBUTING.md#translations)
 
-Du kannst mit deinem Namen oder einem Pseudonym unterzeichnen. Für Unternehmen, Forschungseinrichtungen, Open-Source-Projekte und Gemeinschaften kann eine bevollmächtigte Person unterzeichnen. Füge der gemeinsamen Liste eine Zeile hinzu und erstelle einen Pull Request.
+Als Privatperson kannst du deinen Namen oder ein Pseudonym angeben. Für Unternehmen, Institutionen, Open-Source-Projekte oder Gemeinschaften darfst du nur mit deren Zustimmung unterzeichnen. Mit den Formularen oben erstellst du ein öffentliches Issue, ohne Dateien zu bearbeiten. Alternativ kannst du [per PR unterzeichnen](SIGNATORIES.md#pr). Ein Weg genügt. Alle freigegebenen Einträge erscheinen in derselben Liste. Du entscheidest selbst, ob du einen Stern vergibst oder den Brief teilst.
 
 ## Offener Brief an Anthropic
 
@@ -38,7 +40,7 @@ Mit deiner Unterschrift unterstützt du diesen Brief öffentlich. Alle Unterzeic
 Du kannst diesen Beitrag kopieren und in deinem eigenen Namen teilen, ohne dabei für deine Organisation zu sprechen.
 
 ```text
-Fairer Zugang zu Claude, keine willkürlichen Sperren und Respekt für ein Nein zum KI-Training. Die No Claude Initiative ruft zum freiwilligen Boykott von Anthropic auf. Wer zustimmt, kann den offenen Brief unterzeichnen.
+Für fairen Zugang zu Claude, gegen willkürliche Sperren und für das Recht, KI-Training abzulehnen. Die No Claude Initiative ruft zum freiwilligen Boykott von Anthropic auf. Unterzeichne per Issue oder PR.
 https://github.com/hugengyong/no-claude-initiative
 ```
 
