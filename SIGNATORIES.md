@@ -2,9 +2,9 @@
 
 [中文倡议书](README.md) · [English statement](README.en.md) · [参与指南 / Contributing](CONTRIBUTING.md)
 
-联名表示自愿支持 No Claude 倡议，抵制 Anthropic 及其关联主体。联名本身不会改变任何代码或数据的许可。
+我们主张人工智能应当造福全人类，技术进步的成果应由大家共享。我们自愿支持 No Claude 倡议，抵制 Anthropic 及其关联主体。联名本身不会改变任何代码或数据的许可。
 
-By signing, you voluntarily support the No Claude campaign to boycott Anthropic and its affiliates. Signing does not change any code or data licenses.
+We believe AI should benefit all of humanity and everyone should share in the gains. We voluntarily support the No Claude campaign to boycott Anthropic and its affiliates. Signing does not change any code or data licenses.
 
 ## 如何联名
 

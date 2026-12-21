@@ -2,15 +2,25 @@
 
 [简体中文](README.md) · **English**　|　[Sign the statement](SIGNATORIES.md) · [Contribution guide](CONTRIBUTING.md)
 
-> **We choose to share. We choose to say no to Anthropic.**
+> **Built on the knowledge of many. For the good of all.**
 
 ## An open letter to open source communities and data stewards worldwide
 
-A one-line patch can take nights of debugging. A collection of texts you can download in seconds may have taken volunteers years to proofread. We share that work so the next person can build on it. Wherever our code and data travel, we want the wishes of the people behind them to travel with them.
+**We believe the highest purpose of artificial intelligence is to do as much good as possible for all of humanity.**
+
+We share our code, knowledge and data because we want children to explore the world in their own languages, blind and low-vision readers to have greater access to information, and workers to spend the time they save on themselves and their families. Everyone deserves to share in these gains, wherever they were born, whatever language they speak and however much money they have.
+
+Extremists must never be allowed to use AI to spread hatred or incite violence. Nor should a handful of people use their financial and technological power to claim the wealth we create together while leaving everyone else to bear the risks and costs.
+
+A one-line patch can take nights of debugging. A collection of texts you can download in seconds may have taken volunteers years to proofread. Companies that build AI with this work should explain where their data comes from and how they use it, honor contributors' requests to opt out and share the financial benefits with the communities that make their work possible.
+
+## Our call to action
+
+> **We choose to share. We choose to say no to Anthropic.**
 
 **No Claude invites developers, open source projects, data contributors, research institutions and companies worldwide to join a boycott of Anthropic and its affiliates.** We oppose their use of our code, documentation, corpora and datasets to train, fine-tune or evaluate models.
 
-We call on Anthropic and its affiliates to stop crawling projects whose maintainers have said no and to exclude their contents from model training, fine-tuning and evaluation. Give maintainers a way to opt out an entire repository or dataset and verify the outcome.
+We call on Anthropic and its affiliates to stop crawling projects whose maintainers have said no and to exclude their contents from model training, fine-tuning and evaluation. Give maintainers a way to request exclusion of an entire repository or dataset and verify the outcome.
 
 We urge all open source maintainers and data stewards, where they have the authority and existing licenses and contracts permit, to decline requests from Anthropic and its affiliates for new special licenses, private data and dedicated API access. Whether you maintain a single package or run a data platform, you can start by making your position public.
 
@@ -21,7 +31,9 @@ We urge all open source maintainers and data stewards, where they have the autho
 If you can speak for your project, copy this statement into its README, dataset card or website. Identify the repositories, versions or data it covers.
 
 ```markdown
-This project supports No Claude. We oppose crawling by Anthropic and its affiliates
+This project supports No Claude. We believe AI should benefit everyone and that
+those who build it should respect contributors' wishes.
+We oppose crawling by Anthropic and its affiliates
 and their use of this project's contents to train, fine-tune or evaluate models.
 Please exclude this project from those activities. This statement expresses the
 maintainers' wishes. Existing license terms remain unchanged.
