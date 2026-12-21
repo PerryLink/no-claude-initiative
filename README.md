@@ -2,9 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
+[![No Claude Initiative — a red prohibition sign crosses out Claude above an open book. Sign the letter.](assets/no-claude.png)](SIGNATORIES.md)
+
 > **Collective Intelligence. Shared Prosperity.**
 
-A global open letter asking Anthropic and its affiliates to respect contributors who say no to the use of their code and data for AI training.
+A global open letter calling on Anthropic and its affiliates to ensure fair access to Claude, end arbitrary account suspensions and respect contributors who decline to have their code and data used for AI training.
 
 **[Sign the letter →](SIGNATORIES.md)** · [Related projects](RELATED.md) · [Help translate](CONTRIBUTING.md#translations)
 
@@ -14,13 +16,16 @@ Anyone can sign with a name or handle. Companies, research institutions, open so
 
 We believe AI should do as much good as possible for all of humanity. We share code and data so children can learn in their own languages and workers can spend more time with their families. We oppose the use of AI by extremists to spread hatred or incite violence. We also oppose concentrating the wealth created by millions in the hands of a few while everyone else bears the risks.
 
-On December 18, 2026, [Anthropic announced](https://www.anthropic.com/news/expanding-safeguards-ai-research) plans to block large language model pretraining research on its next public Opus model for safety reasons. Its internal research models are exempt. We believe the people whose work helps advance AI should also have a say in how that work is used.
+On December 18, 2026, [Anthropic announced](https://www.anthropic.com/news/expanding-safeguards-ai-research) plans to block large language model pretraining research on its next public Opus model for safety reasons. Its internal research models are exempt. Anthropic also limits access for individuals and organizations under its [Supported Regions Policy](https://www.anthropic.com/legal/supported-regions) and offers [an appeal process for suspended accounts](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals).
 
-**We choose to share. We choose to say no to Anthropic.** We support a voluntary boycott of Anthropic and its affiliates. We ask them to take three steps.
+People should be able to challenge a decision that cuts off their access to AI tools. Those who contribute to AI should also have a say in how their work is used.
 
-1. **Respect a refusal.** Stop crawling projects that opt out. Exclude their code, documentation and datasets from training, fine-tuning and evaluation.
-2. **Make the result verifiable.** Let maintainers submit a repository or dataset URL and check what was excluded and when.
-3. **Share the benefits.** Explain where training materials come from and how the communities that maintain them share in the benefits.
+**We choose to share. We choose to say no to Anthropic.** We support a voluntary boycott of Anthropic and its affiliates. We ask them to take four steps.
+
+1. **Protect fair access and end arbitrary suspensions.** Where the law permits, lift blanket restrictions based on location. Apply the same risk standards to legitimate research inside and outside Anthropic. Explain each account suspension, set a clear deadline for human review of appeals and promptly restore access after mistakes.
+2. **Respect a refusal.** Stop crawling projects that opt out. Exclude their code, documentation and datasets from training, fine-tuning and evaluation.
+3. **Make the result verifiable.** Let maintainers submit a repository or dataset URL and check what was excluded and when.
+4. **Share the benefits.** Explain where training materials come from and how the communities that maintain them share in the benefits.
 
 ## What your signature means
 
@@ -29,7 +34,8 @@ Signing publicly endorses this letter. Each signatory decides independently how 
 If you can speak for a project, you can also copy this notice into its README or dataset card.
 
 ```markdown
-We support the No Claude Initiative. We ask Anthropic and its affiliates
+We support the No Claude Initiative. We call for fair access to Claude
+and a fair review of account suspensions. We ask Anthropic and its affiliates
 to exclude this project from crawling, AI training, fine-tuning and evaluation.
 This request leaves our existing license unchanged.
 ```

@@ -2,9 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
+[![No Claude Initiative con la palabra «Claude» tachada](assets/no-claude.png)](SIGNATORIES.md)
+
 > **Inteligencia colectiva. Prosperidad compartida.**
 
-En esta carta abierta internacional pedimos a Anthropic y a sus entidades afiliadas que respeten la decisión de quienes se oponen a que su código y sus datos se utilicen para entrenar modelos de IA.
+En esta carta abierta internacional pedimos a Anthropic y a sus entidades afiliadas que respeten la decisión de quienes se oponen a que su código y sus datos se utilicen para entrenar modelos de IA. Pedimos un acceso equitativo a Claude y nos oponemos a la suspensión arbitraria de cuentas.
 
 **[Firma la carta →](SIGNATORIES.md)** · [Proyectos relacionados](RELATED.md) · [Ayuda a traducir](CONTRIBUTING.md#translations)
 
@@ -14,13 +16,14 @@ Cualquier persona puede firmar con su nombre o seudónimo. Las empresas, las ins
 
 Creemos que la IA debe contribuir al máximo al bienestar de toda la humanidad. Compartimos código y datos para que los niños puedan aprender en su propia lengua y quienes trabajan puedan pasar más tiempo con sus familias. Nos oponemos al uso de la IA para difundir mensajes extremistas de odio o incitar a la violencia. También rechazamos que la riqueza creada por millones de personas se concentre en manos de unas pocas mientras las demás asumen los riesgos.
 
-El 18 de diciembre de 2026, [Anthropic anunció](https://www.anthropic.com/news/expanding-safeguards-ai-research) que, por motivos de seguridad, prevé bloquear el uso de su próximo modelo Opus público para investigar el preentrenamiento de grandes modelos de lenguaje. Sus modelos internos de investigación están exentos de esta restricción. Creemos que quienes contribuyen al avance de la IA también deben tener voz en las decisiones sobre el uso de su trabajo.
+El 18 de diciembre de 2026, [Anthropic anunció](https://www.anthropic.com/news/expanding-safeguards-ai-research) que, por motivos de seguridad, prevé bloquear el uso de su próximo modelo Opus público para investigar el preentrenamiento de grandes modelos de lenguaje. Sus modelos internos de investigación están exentos de esta restricción. La [política regional de Anthropic](https://www.anthropic.com/legal/supported-regions) limita el acceso de usuarios y organizaciones de determinadas regiones, y la empresa ofrece un [procedimiento para apelar la suspensión de una cuenta](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals). Creemos que quienes contribuyen al avance de la IA también deben tener voz en las decisiones sobre el uso de su trabajo.
 
-**Elegimos compartir. Elegimos decirle que no a Anthropic.** Apoyamos un boicot voluntario a Anthropic y a sus entidades afiliadas. Les pedimos que adopten tres medidas.
+**Elegimos compartir. Elegimos decirle que no a Anthropic.** Apoyamos un boicot voluntario a Anthropic y a sus entidades afiliadas. Les pedimos que adopten cuatro medidas.
 
-1. **Respetar la negativa.** Dejen de rastrear los proyectos que soliciten quedar excluidos. Excluyan su código, documentación y conjuntos de datos del entrenamiento, el ajuste fino y la evaluación de modelos.
-2. **Permitir que se verifiquen los resultados.** Quienes mantienen los proyectos deben poder enviar la URL de un repositorio o conjunto de datos y comprobar qué se excluyó y cuándo.
-3. **Compartir los beneficios.** Expliquen de dónde proceden los materiales de entrenamiento y cómo se reparten los beneficios con las comunidades que los mantienen.
+1. **Garantizar un acceso equitativo.** Siempre que la ley lo permita, eliminen las restricciones generales basadas en la ubicación geográfica. Apliquen los mismos criterios para evaluar los riesgos de las investigaciones legítimas que se lleven a cabo dentro y fuera de Anthropic. Expliquen los motivos de cada suspensión de cuenta, fijen un plazo claro para que una persona revise cada apelación y restablezcan el acceso sin demora en caso de error.
+2. **Respetar la negativa.** Dejen de rastrear los proyectos que soliciten quedar excluidos. Excluyan su código, documentación y conjuntos de datos del entrenamiento, el ajuste fino y la evaluación de modelos.
+3. **Permitir que se verifiquen los resultados.** Quienes mantienen los proyectos deben poder enviar la URL de un repositorio o conjunto de datos y comprobar qué se excluyó y cuándo.
+4. **Compartir los beneficios.** Expliquen de dónde proceden los materiales de entrenamiento y cómo se reparten los beneficios con las comunidades que los mantienen.
 
 ## Qué significa tu firma
 
@@ -32,7 +35,9 @@ Si tienes autorización para hablar en nombre de un proyecto, también puedes co
 Apoyamos No Claude Initiative. Pedimos a Anthropic y a sus
 entidades afiliadas que no rastreen este proyecto y que lo excluyan del
 entrenamiento, el ajuste fino y la evaluación de modelos de IA.
-Esta solicitud no modifica la licencia vigente.
+Pedimos un acceso equitativo a Claude y una revisión imparcial de las
+suspensiones de cuentas.
+Estas solicitudes no modifican la licencia vigente.
 ```
 
 **[Añade tu nombre](SIGNATORIES.md)** · [Configuración del rastreo web](CONTRIBUTING.md#robots) · [Licencia de la carta · CC BY 4.0](LICENSE)
