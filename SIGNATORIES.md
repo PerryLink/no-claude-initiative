@@ -1,29 +1,31 @@
-# No Claude 联名簿 / Signatories
+# No Claude Initiative
 
-[中文倡议书](README.md) · [English statement](README.en.md) · [参与指南 / Contributing](CONTRIBUTING.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-我们主张人工智能应当造福全人类，技术进步的成果应由大家共享。我们自愿支持 No Claude 倡议，抵制 Anthropic 及其关联主体。联名本身不会改变任何代码或数据的许可。
+**One open letter, one public list.** Signing expresses support for the letter and its call for a voluntary boycott of Anthropic and its affiliates. Your licenses stay unchanged.
 
-We believe AI should benefit all of humanity and everyone should share in the gains. We voluntarily support the No Claude campaign to boycott Anthropic and its affiliates. Signing does not change any code or data licenses.
+**一封公开信，一份全球联名簿。** 签名表示支持倡议书及其中自愿抵制 Anthropic 和关联主体的主张。签名不改变现有许可。
 
-## 如何联名
+## How to sign / 如何联名
 
-1. 阅读倡议书。你可以用本人姓名或网名联名。代表公司、机构、开源项目、社区或其他团体联名须获授权。
-2. 复制下方一行到文末表格末尾，替换占位内容。公开链接可填写官网或公开主页，留空请保留 `—`。
-3. 提交 Pull Request 并勾选联名确认项。每个 PR 只处理一个主体。更名请修改原行，撤回请删除原行。历史提交和 PR 仍可能公开可见。
+1. Read the letter in your language above. Use your name or handle. Sign for a group only with authorization.
+2. Click the pencil on GitHub. Copy one row below to the end of the table. Replace the name and type in any language. Add a public URL or keep `—`.
+3. Preview your row and open a pull request. Complete the checklist. Your entry appears once the PR is merged.
 
-## How to sign
+1. 选择上方语言阅读倡议。可用姓名或网名，代表团体签署须获授权。
+2. 点 GitHub 上的铅笔图标，复制下方任意一行到表格末尾，用自己的语言填写名称和类型。可附公开链接，或保留 `—`。
+3. 预览表格，提交 Pull Request（PR）并勾选确认项。PR 合并后即列入名单。
 
-1. Read the statement. Sign under your own name or handle. You need authorization to sign for a company, institution, open source project, community, or other group.
-2. Copy one line below to the end of the table and replace the placeholders. You can add an official website or public profile, or keep `—` to omit the link.
-3. Open a pull request and complete the signing checklist. Use one PR per signatory. To change a name, edit the existing row. To withdraw, delete it. Past commits and PRs may remain public.
+**One signatory per PR.** To update or withdraw, edit or delete your row. Prior commits and PRs may remain public. [Details](CONTRIBUTING.md#scope)
+
+**每个 PR 只处理一位联名者。** 更新或撤回时修改或删除原行。历史提交和 PR 仍可能公开可见。[详细说明](CONTRIBUTING.md#scope)
 
 ```markdown
-| 公开名称 | 主体类型 | — |
-| Public name | Type | — |
+| Your name or handle | Individual | — |
+| 你的组织名称 | 社区 | — |
 ```
 
-## 联名名单 / Signatories
+## Signatories / 联名名单
 
-| 公开名称 / Public name | 类型 / Type | 公开链接（可选） / Public URL (optional) |
+| Public name / 公开名称 | Type / 类型 | Public URL (optional) / 公开链接（可选） |
 | --- | --- | --- |

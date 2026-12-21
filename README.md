@@ -1,50 +1,37 @@
-# No Claude
+# No Claude Initiative
 
-**简体中文** · [English](README.en.md)　|　[参与联名](SIGNATORIES.md) · [提交指南](CONTRIBUTING.md)
+**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-> **集众人之智，谋众人之福。**
+> **Collective Intelligence. Shared Prosperity.**
 
-## 致全球开源社区与数据维护者
+A global open letter asking Anthropic and its affiliates to respect contributors who say no to the use of their code and data for AI training.
 
-**我们相信，人工智能的首要使命，是最大限度地增进全人类的福祉。**
+**[Sign the letter →](SIGNATORIES.md)** · [Related projects](RELATED.md) · [Help translate](CONTRIBUTING.md#translations)
 
-我们愿意分享代码、知识和数据，是希望孩子能用自己的母语探索世界，视障者能更自由地获取信息，劳动者能把技术节省下来的时间留给自己和家人。无论一个人出生在哪里、说哪种语言、拥有多少财富，都应有机会分享技术进步的成果。
+Anyone can sign with a name or handle. Companies, research institutions, open source projects and communities can sign through an authorized representative. Add one row to the shared list in a pull request.
 
-我们反对极端主义者利用 AI 散播仇恨、煽动暴力。我们也反对少数人凭借资本和技术优势，独占亿万人共同创造的财富，却把风险和代价转嫁给整个社会。
+## An open letter to Anthropic
 
-一行补丁，可能花了维护者好几个晚上。一份几秒就能下载的语料，可能花了志愿者几年时间逐字校对。我们主张，使用这些成果开发 AI 的企业应当说清楚数据从哪里来、用在何处，尊重贡献者明确表达的拒绝意愿，并将收益回馈给支持这些技术的社区。
+We believe AI should do as much good as possible for all of humanity. We share code and data so children can learn in their own languages and workers can spend more time with their families. We oppose the use of AI by extremists to spread hatred or incite violence. We also oppose concentrating the wealth created by millions in the hands of a few while everyone else bears the risks.
 
-## 我们的行动
+On December 18, 2026, [Anthropic announced](https://www.anthropic.com/news/expanding-safeguards-ai-research) plans to block large language model pretraining research on its next public Opus model for safety reasons. Its internal research models are exempt. We believe the people whose work helps advance AI should also have a say in how that work is used.
 
-> **开放是我们的选择，拒绝 Anthropic 也是。**
+**We choose to share. We choose to say no to Anthropic.** We support a voluntary boycott of Anthropic and its affiliates. We ask them to take three steps.
 
-**我们发起 No Claude，邀请全球开发者、开源项目、数据贡献者、研究机构和企业共同抵制 Anthropic 及其关联主体。** 我们反对这些主体使用我们的代码、文档、语料和数据集训练、微调或评测模型。
+1. **Respect a refusal.** Stop crawling projects that opt out. Exclude their code, documentation and datasets from training, fine-tuning and evaluation.
+2. **Make the result verifiable.** Let maintainers submit a repository or dataset URL and check what was excluded and when.
+3. **Share the benefits.** Explain where training materials come from and how the communities that maintain them share in the benefits.
 
-我们要求 Anthropic 及其关联主体停止抓取已明确表示拒绝的项目，将相关内容排除在模型训练、微调和评测之外。请提供按仓库或数据集申请退出的渠道，让维护者能够核实处理结果。
+## What your signature means
 
-我们呼吁所有开源项目和数据资产的管理者，在自身权限、现有许可和合同允许的范围内，拒绝向 Anthropic 及其关联主体提供新的专项授权、非公开数据和专用接口。无论你维护一个软件包，还是管理一个数据平台，都可以从公开自己的立场开始。
+Signing publicly endorses this letter. Each signatory decides independently how to act. Existing licenses stay in force. For openly licensed work, we ask Anthropic to honor these requests voluntarily. [Scope, permissions and withdrawal](CONTRIBUTING.md#scope)
 
-**[在联名簿中加上你的名字 →](SIGNATORIES.md)**　每个主体只需一行，通过 Pull Request 提交。个人可以使用网名，代表团体须获得授权。
-
-## 把立场写进自己的项目
-
-如果你有权代表项目，可以把下面这段话放在 README、数据集说明或项目主页中，注明适用的仓库、版本或数据范围。
+If you can speak for a project, you can also copy this notice into its README or dataset card.
 
 ```markdown
-本项目支持 No Claude 倡议。我们主张 AI 应当造福全人类，尊重每一位贡献者的意愿。
-我们反对 Anthropic 及其关联主体抓取本项目内容，
-或将其用于模型训练、微调与评测。请将本项目排除在上述用途之外。
-本声明表达维护者的意愿，现有许可条款保持不变。
+We support the No Claude Initiative. We ask Anthropic and its affiliates
+to exclude this project from crawling, AI training, fine-tuning and evaluation.
+This request leaves our existing license unchanged.
 ```
 
-如果你管理自己的网站，可以用 [robots.txt 示例](examples/robots.txt) 向 Anthropic 的爬虫表达拒绝抓取的意愿。只想拒绝训练抓取时，保留 `ClaudeBot` 一组即可。请先阅读[部署说明](CONTRIBUTING.md#robots)。
-
-## 联名的范围
-
-- **针对哪些主体？** 这里的关联主体指直接或间接控制 Anthropic、受其控制或与其受同一主体控制的组织。仅凭投资、供货、雇佣或使用 Claude 的关系，不把任何人或机构列为抵制对象。
-- **联名会改变许可吗？** 不会。[开源定义第 5 条](https://opensource.org/osd) 和[开放定义第 2.1.6 条](https://opendefinition.org/od/2.1/en/) 都要求平等对待使用者。对已开放的作品，我们请求对方自愿尊重声明。若为有权另行授权的新作品设置特定主体禁用条款，应明确标为受限许可，不能再称为开源软件或开放数据。
-- **签名意味着什么？** 签名表示支持上述倡议。每位联名者独立决定采取哪些行动，联名不构成共同拒绝交易的承诺。请勿在这里[协调商业决策](https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/dealings-competitors/group-boycotts)或骚扰个人。
-
----
-
-欢迎[贡献其他语言版本](CONTRIBUTING.md#translations)。倡议文本采用 [CC BY 4.0](LICENSE)，联名者保留各自名称和标识的相关权利。
+**[Add your name](SIGNATORIES.md)** · [Website crawler settings](CONTRIBUTING.md#robots) · [Letter license · CC BY 4.0](LICENSE)

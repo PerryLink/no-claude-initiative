@@ -1,34 +1,40 @@
-# 参与 No Claude / Contributing to No Claude
+# No Claude Initiative · Contributing / 参与指南
 
-[简体中文](README.md) · [English](README.en.md) · [联名簿 / Signatories](SIGNATORIES.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [Sign / 联名](SIGNATORIES.md) · [Related projects / 相关项目](RELATED.md)
 
-## 提交联名
+<a id="scope"></a>
 
-1. 阅读[倡议书](README.md)，先在[联名簿](SIGNATORIES.md)搜索你的公开名称，避免重复。
-2. 在 GitHub 打开联名簿，点铅笔图标编辑。按提示创建自己的副本（Fork），在表格最后一行下方直接追加一行，中间不要留空行。填写名称、类型（例如企业、基金会、项目、社区、个人）以及可选的公开链接。没有链接时保留 `—`。
-3. 预览表格，确认只改了自己的一行。提交修改并向原仓库的 `main` 分支发起 Pull Request（PR）。标题可用 `联名 — 公开名称`。填写[PR 模板](.github/PULL_REQUEST_TEMPLATE.md)中的联名部分。
+## Signing and withdrawal / 联名和撤回
 
-**代表团体联名**时，请使用可核实身份的维护者账号，或在 PR 说明中提供官网、官方仓库等公开渠道的授权声明。维护者会核对授权、重复项和表格格式，合并后名单生效。无法确认授权时，可以改用个人身份联名。请勿上传身份证件、私人联系方式、内部文件或商业安排。
+**Sign.** Read the letter and search the [shared list](SIGNATORIES.md) for your name. Edit the file on GitHub, fork if prompted and add one row without a blank line. Preview the table and open a pull request against `main`. Pick one action in the [PR template](.github/PULL_REQUEST_TEMPLATE.md). Your entry appears after review and merge.
 
-**更名、更新或撤回**时，请用原账号或同样可核实授权的账号修改或删除原行，提交 PR 并注明操作。撤回无需说明理由。历史提交、PR 和其他人的副本仍可能保留旧记录。发现冒名联名，可以在相应 PR 中指出并请求核查。
+**联名。** 阅读倡议后，先在[联名簿](SIGNATORIES.md)确认没有重复条目。在 GitHub 编辑文件，按提示创建副本（Fork），紧接表格最后一行添加一行。预览后向 `main` 提交 PR，在 [PR 模板](.github/PULL_REQUEST_TEMPLATE.md)中选择一项操作。审核合并后即列入名单。
 
-## Sign the statement
+**Groups.** Use an authorized, verifiable account or link to public confirmation on the group's official site or repository. Never post private documents or contact details. Maintainers check authorization, duplicates and formatting. A personal signature represents only the individual.
 
-1. Read the [statement](README.en.md) and search the [signatories](SIGNATORIES.md) for your public name to avoid duplicates.
-2. Open the list on GitHub and click the pencil icon. Fork the repository if prompted. Append one row directly below the table without a blank line. Enter a name, a type (company, foundation, project, community, individual, etc.) and an optional public link. Keep `—` if you omit the link.
-3. Preview the table and check that only your row changed. Commit the edit and open a pull request (PR) against the original repository's `main` branch. A suggested title is `Sign — Public name`. Fill out the signatures section of the [PR template](.github/PULL_REQUEST_TEMPLATE.md).
+**团体。** 请用可核实的授权账号提交，或在 PR 中附上官网或官方仓库的公开授权说明。请勿上传私人文件和联系方式。维护者会核对授权、重复项和格式。个人签名仅代表本人。
 
-**Signing for a group** requires authorization. Use a verifiable maintainer account or link to public confirmation on an official website or repository in your PR. Maintainers check authorization, duplicates and formatting before merging the entry into the list. If you cannot show authorization, you can sign as an individual. Keep identity documents, private contact details, internal records and commercial arrangements out of the PR.
+**Update or withdraw.** Use the original account or another verifiably authorized account to edit or delete your row in a PR. No reason is needed. Past commits, PRs and copies may retain earlier entries. Report impersonation on the original PR.
 
-**To rename, update or withdraw**, use the original account or another verifiably authorized account. Edit or delete the row and open a PR indicating the action. No reason is needed for withdrawal. Past commits, PRs and copies may retain the old entry. Report impersonation by requesting a review on the relevant PR.
+**更新或撤回。** 使用原账号或其他可核实授权的账号，通过 PR 修改或删除原行，无需说明理由。历史提交、PR 和其他副本仍可能保留旧记录。如遇冒名，请在原 PR 中提出核查请求。
+
+## Scope of the letter / 倡议范围
+
+- **Affiliates** are organizations that directly or indirectly control Anthropic, are controlled by it or share a controlling entity with it. Being a customer, employee, supplier or investor alone does not qualify. Do not target individuals.
+- **Choice of action.** Where existing obligations allow, we encourage rights holders to decline requests for new special licenses, private data or dedicated API access. Each signatory acts independently. Do not [coordinate commercial decisions](https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/dealings-competitors/group-boycotts) here.
+- **Licensing.** This letter does not change permissions. The [Open Source Definition §5](https://opensource.org/osd) and [Open Definition §2.1.6](https://opendefinition.org/od/2.1/en/) rule out licenses that exclude specific users.
+
+- **关联主体**指直接或间接控制 Anthropic、受其控制或与其受同一主体控制的组织。仅有客户、雇佣、供货或投资关系不在此列。请勿针对个人。
+- **自主行动。** 在权限和现有义务允许的范围内，我们倡导权利人拒绝提供新的专项授权、非公开数据或专用接口。联名者各自决定行动，请勿在此[协调商业决策](https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/dealings-competitors/group-boycotts)。
+- **许可。** 联名不改变任何既有授权。排除特定使用者的许可不符合[开源定义第 5 条](https://opensource.org/osd)及[开放定义第 2.1.6 条](https://opendefinition.org/od/2.1/en/)。
 
 <a id="translations"></a>
 
-## 翻译 / Translations
+## Translations / 翻译
 
-以 [中文](README.md) 或 [英文](README.en.md) 版为基础，在根目录新增 `README.<语言代码>.md`，例如 `README.es.md`。更新各版本顶部的语言导航，所有版本共用一份联名簿。翻译与联名请分开提交。贡献文字即表示你有权按[项目许可](LICENSE)分享这些文字。
+Use the [English letter](README.md) as the source. Add `README.<language-code>.md` (for example `README.pt.md`) and update the language links in every README and the [shared list](SIGNATORIES.md). Keep a single signatory table. Submit translations separately from signatures. Contributed text follows the [project license](LICENSE).
 
-Translate the [Chinese](README.md) or [English](README.en.md) text into a new root file such as `README.es.md`. Update the language links in each README and use the same signatory list for every language. Submit translations separately from signatures. By contributing text you confirm that you can share it under the [project license](LICENSE).
+以[英文版](README.md)为底稿，新增 `README.<语言代码>.md`（如 `README.pt.md`）。请更新各版 README 和[联名簿](SIGNATORIES.md)的语言导航。所有语言共用一份名单。翻译和联名分开提交，文字贡献遵循[项目许可](LICENSE)。
 
 <a id="robots"></a>
 
